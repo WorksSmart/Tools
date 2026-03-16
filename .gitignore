@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/slnx.sqlite
+/.vs/ProjectSettings.json
+/.vs/Tools/FileContentIndex/6add0a3b-1592-4502-b52c-6c3dfb9fd413.vsidx
+/.vs/Tools/FileContentIndex/7e48caf9-fb75-4b92-9fe1-8aadf14a4a39.vsidx
+/.vs/Tools/FileContentIndex/dc987493-a3a2-4df8-9d24-686bea99b188.vsidx
+/.vs/Tools/v17/.wsuo
+/.vs/Tools/v17/DocumentLayout.json
+/.vs/VSWorkspaceState.json
